@@ -1,0 +1,1520 @@
+"Table 12. Median Family Income and Expenditure, by Region, Province, and HUC,and Per Capita Income Decile: 2023"
+"Region, Province, and HUC","Per Capita Income Decile","Median Income (in Thousands)","Median Expenditure (in Thousands)"
+"PHILIPPINES","All Income Groups",261.57,205.90
+"PHILIPPINES","First Decile",137.83,121.26
+"PHILIPPINES","Second Decile",175.16,146.90
+"PHILIPPINES","Third Decile",196.08,163.21
+"PHILIPPINES","Fourth Decile",228.41,185.07
+"PHILIPPINES","Fifth Decile",259.69,204.24
+"PHILIPPINES","Sixth Decile",296.31,227.19
+"PHILIPPINES","Seventh Decile",338.52,247.50
+"PHILIPPINES","Eighth Decile",391.46,285.53
+"PHILIPPINES","Ninth Decile",481.13,328.81
+"PHILIPPINES","Tenth Decile",723.23,454.80
+"NATIONAL CAPITAL REGION","All Income Groups",404.06,318.39
+"NATIONAL CAPITAL REGION","First Decile",250.68,240.19
+"NATIONAL CAPITAL REGION","Second Decile",302.92,269.17
+"NATIONAL CAPITAL REGION","Third Decile",323.56,282.07
+"NATIONAL CAPITAL REGION","Fourth Decile",366.41,298.57
+"NATIONAL CAPITAL REGION","Fifth Decile",407.70,320.90
+"NATIONAL CAPITAL REGION","Sixth Decile",445.32,340.69
+"NATIONAL CAPITAL REGION","Seventh Decile",489.24,361.37
+"NATIONAL CAPITAL REGION","Eighth Decile",548.96,386.57
+"NATIONAL CAPITAL REGION","Ninth Decile",606.93,411.85
+"NATIONAL CAPITAL REGION","Tenth Decile",930.80,608.06
+"City of Manila","All Income Groups",398.55,342.91
+"City of Manila","First Decile",235.83,250.30
+"City of Manila","Second Decile",307.47,288.65
+"City of Manila","Third Decile",341.88,310.70
+"City of Manila","Fourth Decile",381.66,332.42
+"City of Manila","Fifth Decile",398.28,347.34
+"City of Manila","Sixth Decile",434.78,344.36
+"City of Manila","Seventh Decile",497.35,391.66
+"City of Manila","Eighth Decile",588.55,456.39
+"City of Manila","Ninth Decile",584.92,412.74
+"City of Manila","Tenth Decile",728.00,509.89
+"City of Mandaluyong","All Income Groups",503.02,415.30
+"City of Mandaluyong","First Decile",323.12,314.20
+"City of Mandaluyong","Second Decile",365.65,341.64
+"City of Mandaluyong","Third Decile",428.02,383.75
+"City of Mandaluyong","Fourth Decile",437.97,350.85
+"City of Mandaluyong","Fifth Decile",521.06,378.27
+"City of Mandaluyong","Sixth Decile",504.43,413.09
+"City of Mandaluyong","Seventh Decile",588.00,420.63
+"City of Mandaluyong","Eighth Decile",883.50,629.14
+"City of Mandaluyong","Ninth Decile",984.17,625.76
+"City of Mandaluyong","Tenth Decile",1262.40,808.68
+"City of San Juan","All Income Groups",601.02,492.25
+"City of San Juan","First Decile",330.25,322.24
+"City of San Juan","Second Decile",457.58,404.29
+"City of San Juan","Third Decile",489.40,444.21
+"City of San Juan","Fourth Decile",459.68,373.15
+"City of San Juan","Fifth Decile",658.94,499.55
+"City of San Juan","Sixth Decile",665.90,505.23
+"City of San Juan","Seventh Decile",920.00,817.59
+"City of San Juan","Eighth Decile",712.30,578.87
+"City of San Juan","Ninth Decile",1439.00,1115.69
+"City of San Juan","Tenth Decile",1313.74,1023.29
+"Quezon City","All Income Groups",395.58,320.05
+"Quezon City","First Decile",267.04,248.66
+"Quezon City","Second Decile",307.49,277.12
+"Quezon City","Third Decile",317.09,270.64
+"Quezon City","Fourth Decile",362.45,301.60
+"Quezon City","Fifth Decile",395.81,329.03
+"Quezon City","Sixth Decile",395.41,327.09
+"Quezon City","Seventh Decile",475.05,372.29
+"Quezon City","Eighth Decile",530.79,397.04
+"Quezon City","Ninth Decile",564.24,450.02
+"Quezon City","Tenth Decile",769.00,589.99
+"City of Marikina","All Income Groups",451.80,370.55
+"City of Marikina","First Decile",267.20,259.92
+"City of Marikina","Second Decile",301.76,272.86
+"City of Marikina","Third Decile",330.90,274.12
+"City of Marikina","Fourth Decile",376.71,324.47
+"City of Marikina","Fifth Decile",451.80,392.59
+"City of Marikina","Sixth Decile",476.77,380.44
+"City of Marikina","Seventh Decile",583.90,474.52
+"City of Marikina","Eighth Decile",585.60,484.08
+"City of Marikina","Ninth Decile",720.36,556.48
+"City of Marikina","Tenth Decile",1115.00,830.36
+"City of Pasig","All Income Groups",451.76,347.60
+"City of Pasig","First Decile",248.23,234.30
+"City of Pasig","Second Decile",306.82,266.03
+"City of Pasig","Third Decile",356.90,306.86
+"City of Pasig","Fourth Decile",395.55,308.80
+"City of Pasig","Fifth Decile",464.21,364.08
+"City of Pasig","Sixth Decile",521.60,392.36
+"City of Pasig","Seventh Decile",587.17,402.62
+"City of Pasig","Eighth Decile",566.21,385.44
+"City of Pasig","Ninth Decile",693.60,467.23
+"City of Pasig","Tenth Decile",1278.19,737.62
+"City of Caloocan","All Income Groups",341.09,273.23
+"City of Caloocan","First Decile",242.66,236.79
+"City of Caloocan","Second Decile",274.50,246.97
+"City of Caloocan","Third Decile",278.00,239.95
+"City of Caloocan","Fourth Decile",315.58,263.49
+"City of Caloocan","Fifth Decile",350.80,278.65
+"City of Caloocan","Sixth Decile",376.66,293.65
+"City of Caloocan","Seventh Decile",412.46,300.51
+"City of Caloocan","Eighth Decile",438.40,303.55
+"City of Caloocan","Ninth Decile",470.79,320.06
+"City of Caloocan","Tenth Decile",534.20,339.89
+"City of Malabon","All Income Groups",323.78,261.12
+"City of Malabon","First Decile",220.10,207.18
+"City of Malabon","Second Decile",247.40,219.54
+"City of Malabon","Third Decile",274.64,232.83
+"City of Malabon","Fourth Decile",295.61,244.15
+"City of Malabon","Fifth Decile",316.33,251.85
+"City of Malabon","Sixth Decile",380.80,290.32
+"City of Malabon","Seventh Decile",416.30,307.12
+"City of Malabon","Eighth Decile",383.58,282.92
+"City of Malabon","Ninth Decile",485.30,346.43
+"City of Malabon","Tenth Decile",484.60,366.96
+"City of Navotas","All Income Groups",306.52,258.45
+"City of Navotas","First Decile",216.40,212.77
+"City of Navotas","Second Decile",237.77,218.40
+"City of Navotas","Third Decile",290.85,253.47
+"City of Navotas","Fourth Decile",267.30,245.66
+"City of Navotas","Fifth Decile",294.40,260.92
+"City of Navotas","Sixth Decile",328.56,265.11
+"City of Navotas","Seventh Decile",344.95,274.95
+"City of Navotas","Eighth Decile",339.35,270.00
+"City of Navotas","Ninth Decile",410.64,315.62
+"City of Navotas","Tenth Decile",436.60,313.37
+"City of Valenzuela","All Income Groups",345.39,276.83
+"City of Valenzuela","First Decile",242.50,221.99
+"City of Valenzuela","Second Decile",264.20,227.39
+"City of Valenzuela","Third Decile",276.25,229.37
+"City of Valenzuela","Fourth Decile",322.42,287.82
+"City of Valenzuela","Fifth Decile",370.13,285.78
+"City of Valenzuela","Sixth Decile",400.10,305.64
+"City of Valenzuela","Seventh Decile",438.20,316.07
+"City of Valenzuela","Eighth Decile",415.30,322.01
+"City of Valenzuela","Ninth Decile",415.21,302.16
+"City of Valenzuela","Tenth Decile",577.50,378.35
+"City of Las Pi�as","All Income Groups",482.57,331.32
+"City of Las Pi�as","First Decile",284.46,246.22
+"City of Las Pi�as","Second Decile",336.58,278.42
+"City of Las Pi�as","Third Decile",383.92,281.14
+"City of Las Pi�as","Fourth Decile",443.76,301.49
+"City of Las Pi�as","Fifth Decile",502.17,337.12
+"City of Las Pi�as","Sixth Decile",567.91,339.14
+"City of Las Pi�as","Seventh Decile",553.35,374.76
+"City of Las Pi�as","Eighth Decile",674.61,433.87
+"City of Las Pi�as","Ninth Decile",828.03,487.58
+"City of Las Pi�as","Tenth Decile",966.67,586.31
+"City of Muntinlupa","All Income Groups",429.21,330.94
+"City of Muntinlupa","First Decile",294.40,262.39
+"City of Muntinlupa","Second Decile",336.50,291.53
+"City of Muntinlupa","Third Decile",386.80,307.46
+"City of Muntinlupa","Fourth Decile",404.32,331.09
+"City of Muntinlupa","Fifth Decile",401.18,310.26
+"City of Muntinlupa","Sixth Decile",494.20,381.96
+"City of Muntinlupa","Seventh Decile",505.96,369.63
+"City of Muntinlupa","Eighth Decile",492.08,344.65
+"City of Muntinlupa","Ninth Decile",610.90,411.43
+"City of Muntinlupa","Tenth Decile",741.30,481.36
+"City of Para�aque","All Income Groups",439.00,311.46
+"City of Para�aque","First Decile",274.73,251.52
+"City of Para�aque","Second Decile",322.78,277.24
+"City of Para�aque","Third Decile",335.92,255.56
+"City of Para�aque","Fourth Decile",406.22,297.68
+"City of Para�aque","Fifth Decile",438.99,310.82
+"City of Para�aque","Sixth Decile",507.52,324.33
+"City of Para�aque","Seventh Decile",553.76,363.47
+"City of Para�aque","Eighth Decile",580.80,362.39
+"City of Para�aque","Ninth Decile",716.20,507.44
+"City of Para�aque","Tenth Decile",1068.50,714.77
+"Pasay City","All Income Groups",402.22,294.51
+"Pasay City","First Decile",269.61,250.45
+"Pasay City","Second Decile",302.08,267.22
+"Pasay City","Third Decile",345.95,278.91
+"Pasay City","Fourth Decile",379.67,273.37
+"Pasay City","Fifth Decile",434.00,303.02
+"Pasay City","Sixth Decile",457.02,335.45
+"Pasay City","Seventh Decile",464.35,320.69
+"Pasay City","Eighth Decile",571.88,350.53
+"Pasay City","Ninth Decile",587.00,324.26
+"Pasay City","Tenth Decile",662.00,359.07
+"City of Makati","All Income Groups",513.31,370.22
+"City of Makati","First Decile",280.98,260.51
+"City of Makati","Second Decile",367.69,284.75
+"City of Makati","Third Decile",456.41,357.43
+"City of Makati","Fourth Decile",464.00,341.54
+"City of Makati","Fifth Decile",517.14,354.94
+"City of Makati","Sixth Decile",548.96,389.99
+"City of Makati","Seventh Decile",666.35,380.12
+"City of Makati","Eighth Decile",670.00,434.69
+"City of Makati","Ninth Decile",746.40,481.32
+"City of Makati","Tenth Decile",1950.00,1311.91
+"Pateros","All Income Groups",425.00,318.77
+"Pateros","First Decile",243.68,227.84
+"Pateros","Second Decile",293.85,259.47
+"Pateros","Third Decile",336.00,255.92
+"Pateros","Fourth Decile",404.50,299.86
+"Pateros","Fifth Decile",457.08,345.05
+"Pateros","Sixth Decile",485.00,359.47
+"Pateros","Seventh Decile",459.00,346.65
+"Pateros","Eighth Decile",572.79,375.72
+"Pateros","Ninth Decile",718.84,428.77
+"Pateros","Tenth Decile",860.00,487.05
+"City of Taguig","All Income Groups",407.34,312.10
+"City of Taguig","First Decile",227.83,211.26
+"City of Taguig","Second Decile",275.08,265.97
+"City of Taguig","Third Decile",330.29,287.08
+"City of Taguig","Fourth Decile",359.92,292.33
+"City of Taguig","Fifth Decile",387.50,300.62
+"City of Taguig","Sixth Decile",463.14,337.74
+"City of Taguig","Seventh Decile",493.90,348.02
+"City of Taguig","Eighth Decile",552.94,382.51
+"City of Taguig","Ninth Decile",668.78,406.98
+"City of Taguig","Tenth Decile",1065.00,643.09
+"CORDILLERA ADMINISTRATIVE REGION","All Income Groups",280.41,210.82
+"CORDILLERA ADMINISTRATIVE REGION","First Decile",171.98,159.28
+"CORDILLERA ADMINISTRATIVE REGION","Second Decile",207.54,179.73
+"CORDILLERA ADMINISTRATIVE REGION","Third Decile",231.20,184.62
+"CORDILLERA ADMINISTRATIVE REGION","Fourth Decile",257.83,199.18
+"CORDILLERA ADMINISTRATIVE REGION","Fifth Decile",281.02,203.51
+"CORDILLERA ADMINISTRATIVE REGION","Sixth Decile",321.50,224.91
+"CORDILLERA ADMINISTRATIVE REGION","Seventh Decile",352.18,239.55
+"CORDILLERA ADMINISTRATIVE REGION","Eighth Decile",420.67,261.38
+"CORDILLERA ADMINISTRATIVE REGION","Ninth Decile",437.00,263.68
+"CORDILLERA ADMINISTRATIVE REGION","Tenth Decile",612.83,329.59
+"ABRA","All Income Groups",215.80,192.50
+"ABRA","First Decile",138.55,133.06
+"ABRA","Second Decile",180.44,174.81
+"ABRA","Third Decile",182.12,171.65
+"ABRA","Fourth Decile",203.54,179.34
+"ABRA","Fifth Decile",219.25,193.35
+"ABRA","Sixth Decile",226.14,190.01
+"ABRA","Seventh Decile",244.07,216.23
+"ABRA","Eighth Decile",270.29,205.41
+"ABRA","Ninth Decile",304.72,259.21
+"ABRA","Tenth Decile",505.48,372.34
+"BENGUET (Excluding City of Baguio)","All Income Groups",279.64,203.17
+"BENGUET (Excluding City of Baguio)","First Decile",167.64,155.51
+"BENGUET (Excluding City of Baguio)","Second Decile",211.42,191.02
+"BENGUET (Excluding City of Baguio)","Third Decile",236.10,204.39
+"BENGUET (Excluding City of Baguio)","Fourth Decile",268.96,182.49
+"BENGUET (Excluding City of Baguio)","Fifth Decile",302.86,189.81
+"BENGUET (Excluding City of Baguio)","Sixth Decile",309.25,220.78
+"BENGUET (Excluding City of Baguio)","Seventh Decile",350.00,225.58
+"BENGUET (Excluding City of Baguio)","Eighth Decile",371.70,218.64
+"BENGUET (Excluding City of Baguio)","Ninth Decile",402.80,233.04
+"BENGUET (Excluding City of Baguio)","Tenth Decile",522.95,284.30
+"..City of Baguio","All Income Groups",371.00,261.78
+"..City of Baguio","First Decile",225.15,205.79
+"..City of Baguio","Second Decile",271.74,217.89
+"..City of Baguio","Third Decile",318.50,254.66
+"..City of Baguio","Fourth Decile",367.25,273.90
+"..City of Baguio","Fifth Decile",405.50,270.15
+"..City of Baguio","Sixth Decile",412.96,273.35
+"..City of Baguio","Seventh Decile",476.00,300.03
+"..City of Baguio","Eighth Decile",485.90,296.08
+"..City of Baguio","Ninth Decile",433.40,257.28
+"..City of Baguio","Tenth Decile",608.90,320.88
+"IFUGAO","All Income Groups",238.50,166.11
+"IFUGAO","First Decile",170.53,135.83
+"IFUGAO","Second Decile",206.11,161.36
+"IFUGAO","Third Decile",228.37,164.69
+"IFUGAO","Fourth Decile",216.47,152.82
+"IFUGAO","Fifth Decile",239.61,149.88
+"IFUGAO","Sixth Decile",228.64,166.45
+"IFUGAO","Seventh Decile",261.97,161.82
+"IFUGAO","Eighth Decile",298.97,179.72
+"IFUGAO","Ninth Decile",370.38,229.48
+"IFUGAO","Tenth Decile",617.11,336.23
+"KALINGA","All Income Groups",295.01,228.14
+"KALINGA","First Decile",211.83,185.43
+"KALINGA","Second Decile",234.40,196.72
+"KALINGA","Third Decile",254.31,206.69
+"KALINGA","Fourth Decile",284.86,213.15
+"KALINGA","Fifth Decile",285.61,213.75
+"KALINGA","Sixth Decile",315.22,225.29
+"KALINGA","Seventh Decile",372.17,264.11
+"KALINGA","Eighth Decile",368.58,265.84
+"KALINGA","Ninth Decile",520.88,317.32
+"KALINGA","Tenth Decile",841.89,452.15
+"MOUNTAIN PROVINCE","All Income Groups",230.89,174.40
+"MOUNTAIN PROVINCE","First Decile",177.15,158.37
+"MOUNTAIN PROVINCE","Second Decile",197.40,160.46
+"MOUNTAIN PROVINCE","Third Decile",220.14,167.14
+"MOUNTAIN PROVINCE","Fourth Decile",220.99,160.48
+"MOUNTAIN PROVINCE","Fifth Decile",215.56,163.08
+"MOUNTAIN PROVINCE","Sixth Decile",216.15,151.01
+"MOUNTAIN PROVINCE","Seventh Decile",280.22,190.34
+"MOUNTAIN PROVINCE","Eighth Decile",311.54,189.30
+"MOUNTAIN PROVINCE","Ninth Decile",369.70,219.43
+"MOUNTAIN PROVINCE","Tenth Decile",610.66,346.85
+"APAYAO","All Income Groups",248.86,201.47
+"APAYAO","First Decile",167.55,181.67
+"APAYAO","Second Decile",185.05,186.98
+"APAYAO","Third Decile",203.86,183.26
+"APAYAO","Fourth Decile",211.74,186.01
+"APAYAO","Fifth Decile",240.23,191.75
+"APAYAO","Sixth Decile",236.99,201.04
+"APAYAO","Seventh Decile",319.36,209.67
+"APAYAO","Eighth Decile",377.12,231.76
+"APAYAO","Ninth Decile",493.79,278.61
+"APAYAO","Tenth Decile",959.95,497.88
+"REGION I - ILOCOS REGION","All Income Groups",259.28,190.93
+"REGION I - ILOCOS REGION","First Decile",157.81,128.21
+"REGION I - ILOCOS REGION","Second Decile",189.24,155.90
+"REGION I - ILOCOS REGION","Third Decile",222.46,172.75
+"REGION I - ILOCOS REGION","Fourth Decile",231.39,170.42
+"REGION I - ILOCOS REGION","Fifth Decile",264.11,191.88
+"REGION I - ILOCOS REGION","Sixth Decile",296.06,206.57
+"REGION I - ILOCOS REGION","Seventh Decile",297.83,216.62
+"REGION I - ILOCOS REGION","Eighth Decile",347.35,240.33
+"REGION I - ILOCOS REGION","Ninth Decile",430.29,271.39
+"REGION I - ILOCOS REGION","Tenth Decile",698.67,401.08
+"ILOCOS NORTE","All Income Groups",372.75,264.37
+"ILOCOS NORTE","First Decile",285.64,235.83
+"ILOCOS NORTE","Second Decile",332.34,253.16
+"ILOCOS NORTE","Third Decile",338.36,250.81
+"ILOCOS NORTE","Fourth Decile",365.09,271.25
+"ILOCOS NORTE","Fifth Decile",394.77,258.56
+"ILOCOS NORTE","Sixth Decile",408.24,262.53
+"ILOCOS NORTE","Seventh Decile",408.05,282.91
+"ILOCOS NORTE","Eighth Decile",426.18,267.09
+"ILOCOS NORTE","Ninth Decile",430.34,275.03
+"ILOCOS NORTE","Tenth Decile",803.29,465.96
+"ILOCOS SUR","All Income Groups",268.62,191.97
+"ILOCOS SUR","First Decile",161.84,133.08
+"ILOCOS SUR","Second Decile",209.32,160.78
+"ILOCOS SUR","Third Decile",227.70,169.87
+"ILOCOS SUR","Fourth Decile",239.16,173.18
+"ILOCOS SUR","Fifth Decile",269.11,185.59
+"ILOCOS SUR","Sixth Decile",311.05,214.90
+"ILOCOS SUR","Seventh Decile",319.12,213.58
+"ILOCOS SUR","Eighth Decile",354.39,226.97
+"ILOCOS SUR","Ninth Decile",425.17,239.80
+"ILOCOS SUR","Tenth Decile",734.00,409.43
+"LA UNION","All Income Groups",281.34,204.93
+"LA UNION","First Decile",156.32,130.17
+"LA UNION","Second Decile",199.69,160.91
+"LA UNION","Third Decile",235.47,174.40
+"LA UNION","Fourth Decile",244.83,172.86
+"LA UNION","Fifth Decile",272.56,182.33
+"LA UNION","Sixth Decile",331.46,225.42
+"LA UNION","Seventh Decile",332.11,228.78
+"LA UNION","Eighth Decile",402.16,288.13
+"LA UNION","Ninth Decile",525.73,317.05
+"LA UNION","Tenth Decile",912.99,488.04
+"PANGASINAN","All Income Groups",231.15,175.04
+"PANGASINAN","First Decile",145.11,124.36
+"PANGASINAN","Second Decile",191.69,157.28
+"PANGASINAN","Third Decile",184.43,157.32
+"PANGASINAN","Fourth Decile",218.09,170.42
+"PANGASINAN","Fifth Decile",226.04,158.50
+"PANGASINAN","Sixth Decile",261.51,186.87
+"PANGASINAN","Seventh Decile",258.37,181.84
+"PANGASINAN","Eighth Decile",290.73,199.55
+"PANGASINAN","Ninth Decile",378.03,264.21
+"PANGASINAN","Tenth Decile",574.92,345.90
+"REGION II - CAGAYAN VALLEY","All Income Groups",237.62,177.36
+"REGION II - CAGAYAN VALLEY","First Decile",149.42,128.07
+"REGION II - CAGAYAN VALLEY","Second Decile",184.48,149.69
+"REGION II - CAGAYAN VALLEY","Third Decile",197.50,156.90
+"REGION II - CAGAYAN VALLEY","Fourth Decile",217.25,164.39
+"REGION II - CAGAYAN VALLEY","Fifth Decile",238.40,171.82
+"REGION II - CAGAYAN VALLEY","Sixth Decile",250.66,181.92
+"REGION II - CAGAYAN VALLEY","Seventh Decile",269.25,188.42
+"REGION II - CAGAYAN VALLEY","Eighth Decile",317.78,213.55
+"REGION II - CAGAYAN VALLEY","Ninth Decile",394.89,254.91
+"REGION II - CAGAYAN VALLEY","Tenth Decile",626.80,346.25
+"BATANES","All Income Groups",325.57,215.34
+"BATANES","First Decile",172.16,151.23
+"BATANES","Second Decile",230.46,175.89
+"BATANES","Third Decile",295.34,189.29
+"BATANES","Fourth Decile",283.20,210.37
+"BATANES","Fifth Decile",323.61,209.58
+"BATANES","Sixth Decile",354.29,216.61
+"BATANES","Seventh Decile",386.52,254.91
+"BATANES","Eighth Decile",398.44,250.27
+"BATANES","Ninth Decile",606.54,290.16
+"BATANES","Tenth Decile",869.53,396.24
+"CAGAYAN","All Income Groups",240.71,185.97
+"CAGAYAN","First Decile",138.30,129.83
+"CAGAYAN","Second Decile",188.06,155.00
+"CAGAYAN","Third Decile",204.61,171.40
+"CAGAYAN","Fourth Decile",217.36,164.85
+"CAGAYAN","Fifth Decile",242.57,184.66
+"CAGAYAN","Sixth Decile",268.59,186.01
+"CAGAYAN","Seventh Decile",291.87,207.77
+"CAGAYAN","Eighth Decile",323.58,219.99
+"CAGAYAN","Ninth Decile",414.26,281.98
+"CAGAYAN","Tenth Decile",699.42,370.82
+"ISABELA","All Income Groups",238.62,171.56
+"ISABELA","First Decile",153.81,124.88
+"ISABELA","Second Decile",184.16,149.17
+"ISABELA","Third Decile",197.02,153.07
+"ISABELA","Fourth Decile",218.41,159.45
+"ISABELA","Fifth Decile",237.62,166.46
+"ISABELA","Sixth Decile",247.64,175.68
+"ISABELA","Seventh Decile",263.09,173.85
+"ISABELA","Eighth Decile",304.66,199.84
+"ISABELA","Ninth Decile",380.34,248.84
+"ISABELA","Tenth Decile",562.33,330.60
+"NUEVA VIZCAYA","All Income Groups",225.57,185.73
+"NUEVA VIZCAYA","First Decile",154.85,141.84
+"NUEVA VIZCAYA","Second Decile",171.74,153.58
+"NUEVA VIZCAYA","Third Decile",182.25,156.42
+"NUEVA VIZCAYA","Fourth Decile",209.61,175.79
+"NUEVA VIZCAYA","Fifth Decile",231.04,182.39
+"NUEVA VIZCAYA","Sixth Decile",247.93,206.05
+"NUEVA VIZCAYA","Seventh Decile",258.75,202.18
+"NUEVA VIZCAYA","Eighth Decile",315.93,244.31
+"NUEVA VIZCAYA","Ninth Decile",331.48,251.27
+"NUEVA VIZCAYA","Tenth Decile",557.42,389.28
+"QUIRINO","All Income Groups",226.48,158.76
+"QUIRINO","First Decile",145.56,120.21
+"QUIRINO","Second Decile",167.74,129.45
+"QUIRINO","Third Decile",188.11,130.32
+"QUIRINO","Fourth Decile",199.03,140.69
+"QUIRINO","Fifth Decile",239.67,162.00
+"QUIRINO","Sixth Decile",226.94,154.98
+"QUIRINO","Seventh Decile",262.98,170.36
+"QUIRINO","Eighth Decile",331.16,205.56
+"QUIRINO","Ninth Decile",407.46,232.56
+"QUIRINO","Tenth Decile",761.31,382.51
+"REGION III - CENTRAL LUZON","All Income Groups",314.64,261.69
+"REGION III - CENTRAL LUZON","First Decile",192.26,182.75
+"REGION III - CENTRAL LUZON","Second Decile",235.50,213.14
+"REGION III - CENTRAL LUZON","Third Decile",273.54,234.29
+"REGION III - CENTRAL LUZON","Fourth Decile",288.58,246.88
+"REGION III - CENTRAL LUZON","Fifth Decile",314.07,264.05
+"REGION III - CENTRAL LUZON","Sixth Decile",345.25,282.64
+"REGION III - CENTRAL LUZON","Seventh Decile",383.16,293.22
+"REGION III - CENTRAL LUZON","Eighth Decile",397.09,311.16
+"REGION III - CENTRAL LUZON","Ninth Decile",451.81,345.32
+"REGION III - CENTRAL LUZON","Tenth Decile",588.00,407.64
+"AURORA","All Income Groups",211.15,176.90
+"AURORA","First Decile",143.23,133.11
+"AURORA","Second Decile",171.49,152.41
+"AURORA","Third Decile",190.18,160.17
+"AURORA","Fourth Decile",190.26,156.49
+"AURORA","Fifth Decile",215.19,174.90
+"AURORA","Sixth Decile",209.78,181.46
+"AURORA","Seventh Decile",236.16,179.61
+"AURORA","Eighth Decile",284.43,217.97
+"AURORA","Ninth Decile",373.24,284.77
+"AURORA","Tenth Decile",720.48,470.59
+"BATAAN","All Income Groups",299.50,230.14
+"BATAAN","First Decile",170.35,166.83
+"BATAAN","Second Decile",201.12,197.30
+"BATAAN","Third Decile",224.04,192.64
+"BATAAN","Fourth Decile",276.32,229.31
+"BATAAN","Fifth Decile",308.70,238.76
+"BATAAN","Sixth Decile",328.27,228.58
+"BATAAN","Seventh Decile",336.54,221.78
+"BATAAN","Eighth Decile",401.41,268.00
+"BATAAN","Ninth Decile",489.29,357.26
+"BATAAN","Tenth Decile",812.31,471.95
+"BULACAN","All Income Groups",313.72,257.70
+"BULACAN","First Decile",204.40,189.18
+"BULACAN","Second Decile",235.50,209.23
+"BULACAN","Third Decile",261.88,229.10
+"BULACAN","Fourth Decile",286.51,240.89
+"BULACAN","Fifth Decile",311.69,264.73
+"BULACAN","Sixth Decile",347.40,283.41
+"BULACAN","Seventh Decile",377.72,288.01
+"BULACAN","Eighth Decile",391.22,302.66
+"BULACAN","Ninth Decile",475.00,363.21
+"BULACAN","Tenth Decile",570.56,403.81
+"NUEVA ECIJA","All Income Groups",277.27,226.33
+"NUEVA ECIJA","First Decile",185.22,178.04
+"NUEVA ECIJA","Second Decile",214.62,200.90
+"NUEVA ECIJA","Third Decile",222.66,203.63
+"NUEVA ECIJA","Fourth Decile",258.11,226.89
+"NUEVA ECIJA","Fifth Decile",276.95,221.56
+"NUEVA ECIJA","Sixth Decile",305.45,239.99
+"NUEVA ECIJA","Seventh Decile",296.15,240.74
+"NUEVA ECIJA","Eighth Decile",352.00,261.69
+"NUEVA ECIJA","Ninth Decile",369.08,263.02
+"NUEVA ECIJA","Tenth Decile",515.76,350.84
+"PAMPANGA (Excluding City of Angeles)","All Income Groups",367.60,310.36
+"PAMPANGA (Excluding City of Angeles)","First Decile",265.07,254.82
+"PAMPANGA (Excluding City of Angeles)","Second Decile",304.40,275.65
+"PAMPANGA (Excluding City of Angeles)","Third Decile",333.51,299.55
+"PAMPANGA (Excluding City of Angeles)","Fourth Decile",356.60,308.62
+"PAMPANGA (Excluding City of Angeles)","Fifth Decile",344.25,307.02
+"PAMPANGA (Excluding City of Angeles)","Sixth Decile",389.78,329.35
+"PAMPANGA (Excluding City of Angeles)","Seventh Decile",429.95,343.99
+"PAMPANGA (Excluding City of Angeles)","Eighth Decile",447.00,362.78
+"PAMPANGA (Excluding City of Angeles)","Ninth Decile",504.40,364.83
+"PAMPANGA (Excluding City of Angeles)","Tenth Decile",639.93,406.73
+"..City of Angeles","All Income Groups",437.71,337.67
+"..City of Angeles","First Decile",333.04,281.41
+"..City of Angeles","Second Decile",383.20,323.86
+"..City of Angeles","Third Decile",403.44,321.27
+"..City of Angeles","Fourth Decile",412.20,334.19
+"..City of Angeles","Fifth Decile",458.24,347.76
+"..City of Angeles","Sixth Decile",452.72,342.83
+"..City of Angeles","Seventh Decile",511.70,362.70
+"..City of Angeles","Eighth Decile",534.76,378.03
+"..City of Angeles","Ninth Decile",471.00,355.55
+"..City of Angeles","Tenth Decile",622.00,382.93
+"TARLAC","All Income Groups",303.45,260.11
+"TARLAC","First Decile",180.43,166.08
+"TARLAC","Second Decile",230.18,208.30
+"TARLAC","Third Decile",252.40,232.05
+"TARLAC","Fourth Decile",285.35,246.67
+"TARLAC","Fifth Decile",318.52,266.81
+"TARLAC","Sixth Decile",338.34,274.49
+"TARLAC","Seventh Decile",323.56,283.22
+"TARLAC","Eighth Decile",371.37,295.01
+"TARLAC","Ninth Decile",450.32,344.77
+"TARLAC","Tenth Decile",564.77,426.55
+"ZAMBALES (Excluding City of Olongapo)","All Income Groups",253.53,224.11
+"ZAMBALES (Excluding City of Olongapo)","First Decile",162.38,159.68
+"ZAMBALES (Excluding City of Olongapo)","Second Decile",189.21,177.68
+"ZAMBALES (Excluding City of Olongapo)","Third Decile",209.55,203.78
+"ZAMBALES (Excluding City of Olongapo)","Fourth Decile",222.24,212.66
+"ZAMBALES (Excluding City of Olongapo)","Fifth Decile",265.80,229.47
+"ZAMBALES (Excluding City of Olongapo)","Sixth Decile",248.90,211.92
+"ZAMBALES (Excluding City of Olongapo)","Seventh Decile",308.43,275.08
+"ZAMBALES (Excluding City of Olongapo)","Eighth Decile",322.03,267.82
+"ZAMBALES (Excluding City of Olongapo)","Ninth Decile",382.23,294.32
+"ZAMBALES (Excluding City of Olongapo)","Tenth Decile",480.47,365.59
+"..City of Olongapo","All Income Groups",311.73,280.78
+"..City of Olongapo","First Decile",197.85,191.73
+"..City of Olongapo","Second Decile",244.77,231.49
+"..City of Olongapo","Third Decile",248.72,247.75
+"..City of Olongapo","Fourth Decile",313.09,293.43
+"..City of Olongapo","Fifth Decile",344.10,296.00
+"..City of Olongapo","Sixth Decile",329.20,292.75
+"..City of Olongapo","Seventh Decile",377.66,320.63
+"..City of Olongapo","Eighth Decile",376.41,300.48
+"..City of Olongapo","Ninth Decile",428.47,389.62
+"..City of Olongapo","Tenth Decile",611.58,511.05
+"REGION IVA - CALABARZON","All Income Groups",327.37,254.35
+"REGION IVA - CALABARZON","First Decile",177.45,161.73
+"REGION IVA - CALABARZON","Second Decile",220.12,190.37
+"REGION IVA - CALABARZON","Third Decile",255.25,217.27
+"REGION IVA - CALABARZON","Fourth Decile",287.58,233.50
+"REGION IVA - CALABARZON","Fifth Decile",333.70,253.81
+"REGION IVA - CALABARZON","Sixth Decile",361.09,262.60
+"REGION IVA - CALABARZON","Seventh Decile",435.11,312.94
+"REGION IVA - CALABARZON","Eighth Decile",461.80,329.97
+"REGION IVA - CALABARZON","Ninth Decile",557.74,371.41
+"REGION IVA - CALABARZON","Tenth Decile",831.23,525.23
+"BATANGAS","All Income Groups",314.80,231.86
+"BATANGAS","First Decile",187.65,155.45
+"BATANGAS","Second Decile",218.93,180.13
+"BATANGAS","Third Decile",252.76,210.80
+"BATANGAS","Fourth Decile",283.10,196.92
+"BATANGAS","Fifth Decile",329.50,232.71
+"BATANGAS","Sixth Decile",324.07,243.90
+"BATANGAS","Seventh Decile",375.10,272.94
+"BATANGAS","Eighth Decile",446.00,292.04
+"BATANGAS","Ninth Decile",513.37,322.67
+"BATANGAS","Tenth Decile",723.50,461.12
+"CAVITE","All Income Groups",362.78,261.24
+"CAVITE","First Decile",214.87,186.71
+"CAVITE","Second Decile",276.00,212.20
+"CAVITE","Third Decile",296.50,219.74
+"CAVITE","Fourth Decile",333.80,233.77
+"CAVITE","Fifth Decile",367.68,258.57
+"CAVITE","Sixth Decile",432.32,295.81
+"CAVITE","Seventh Decile",442.00,310.45
+"CAVITE","Eighth Decile",473.92,326.74
+"CAVITE","Ninth Decile",593.97,374.34
+"CAVITE","Tenth Decile",820.00,510.61
+"LAGUNA","All Income Groups",350.75,278.01
+"LAGUNA","First Decile",192.73,174.92
+"LAGUNA","Second Decile",243.63,210.23
+"LAGUNA","Third Decile",271.42,238.63
+"LAGUNA","Fourth Decile",305.63,269.38
+"LAGUNA","Fifth Decile",350.39,270.85
+"LAGUNA","Sixth Decile",405.40,317.63
+"LAGUNA","Seventh Decile",406.58,309.07
+"LAGUNA","Eighth Decile",504.20,358.24
+"LAGUNA","Ninth Decile",575.60,393.43
+"LAGUNA","Tenth Decile",896.20,556.39
+"QUEZON (Excluding City of Lucena)","All Income Groups",192.94,178.53
+"QUEZON (Excluding City of Lucena)","First Decile",134.76,136.14
+"QUEZON (Excluding City of Lucena)","Second Decile",167.59,165.83
+"QUEZON (Excluding City of Lucena)","Third Decile",163.22,152.60
+"QUEZON (Excluding City of Lucena)","Fourth Decile",180.29,169.15
+"QUEZON (Excluding City of Lucena)","Fifth Decile",192.87,180.96
+"QUEZON (Excluding City of Lucena)","Sixth Decile",181.60,174.02
+"QUEZON (Excluding City of Lucena)","Seventh Decile",220.10,199.27
+"QUEZON (Excluding City of Lucena)","Eighth Decile",255.41,233.89
+"QUEZON (Excluding City of Lucena)","Ninth Decile",248.23,206.91
+"QUEZON (Excluding City of Lucena)","Tenth Decile",473.80,357.43
+"..City of Lucena","All Income Groups",300.53,265.99
+"..City of Lucena","First Decile",206.51,205.88
+"..City of Lucena","Second Decile",225.34,219.66
+"..City of Lucena","Third Decile",245.61,232.44
+"..City of Lucena","Fourth Decile",279.06,257.68
+"..City of Lucena","Fifth Decile",281.99,264.93
+"..City of Lucena","Sixth Decile",317.00,273.75
+"..City of Lucena","Seventh Decile",345.37,287.21
+"..City of Lucena","Eighth Decile",336.57,289.33
+"..City of Lucena","Ninth Decile",491.67,380.85
+"..City of Lucena","Tenth Decile",654.65,466.18
+"RIZAL","All Income Groups",364.47,294.50
+"RIZAL","First Decile",200.40,184.90
+"RIZAL","Second Decile",247.96,213.76
+"RIZAL","Third Decile",276.52,227.84
+"RIZAL","Fourth Decile",316.78,275.29
+"RIZAL","Fifth Decile",338.38,276.89
+"RIZAL","Sixth Decile",392.49,309.27
+"RIZAL","Seventh Decile",469.28,357.15
+"RIZAL","Eighth Decile",540.66,387.56
+"RIZAL","Ninth Decile",636.98,429.28
+"RIZAL","Tenth Decile",1114.30,654.40
+"MIMAROPA REGION","All Income Groups",189.75,148.44
+"MIMAROPA REGION","First Decile",110.69,95.12
+"MIMAROPA REGION","Second Decile",155.12,127.79
+"MIMAROPA REGION","Third Decile",152.25,129.93
+"MIMAROPA REGION","Fourth Decile",168.63,131.67
+"MIMAROPA REGION","Fifth Decile",189.05,148.97
+"MIMAROPA REGION","Sixth Decile",199.81,151.93
+"MIMAROPA REGION","Seventh Decile",218.01,167.06
+"MIMAROPA REGION","Eighth Decile",257.79,178.33
+"MIMAROPA REGION","Ninth Decile",303.03,209.89
+"MIMAROPA REGION","Tenth Decile",614.45,371.02
+"MARINDUQUE","All Income Groups",206.39,183.57
+"MARINDUQUE","First Decile",147.20,147.81
+"MARINDUQUE","Second Decile",171.68,172.59
+"MARINDUQUE","Third Decile",181.03,170.34
+"MARINDUQUE","Fourth Decile",197.85,178.54
+"MARINDUQUE","Fifth Decile",189.46,166.39
+"MARINDUQUE","Sixth Decile",205.34,179.21
+"MARINDUQUE","Seventh Decile",226.64,175.41
+"MARINDUQUE","Eighth Decile",253.31,201.42
+"MARINDUQUE","Ninth Decile",281.77,228.45
+"MARINDUQUE","Tenth Decile",627.51,414.84
+"OCCIDENTAL MINDORO","All Income Groups",183.59,143.14
+"OCCIDENTAL MINDORO","First Decile",88.90,80.78
+"OCCIDENTAL MINDORO","Second Decile",129.24,105.44
+"OCCIDENTAL MINDORO","Third Decile",160.29,127.38
+"OCCIDENTAL MINDORO","Fourth Decile",165.50,138.20
+"OCCIDENTAL MINDORO","Fifth Decile",182.25,138.03
+"OCCIDENTAL MINDORO","Sixth Decile",198.21,148.16
+"OCCIDENTAL MINDORO","Seventh Decile",195.80,159.28
+"OCCIDENTAL MINDORO","Eighth Decile",262.99,194.87
+"OCCIDENTAL MINDORO","Ninth Decile",351.85,238.79
+"OCCIDENTAL MINDORO","Tenth Decile",707.66,417.52
+"ORIENTAL MINDORO","All Income Groups",201.62,157.74
+"ORIENTAL MINDORO","First Decile",112.91,107.36
+"ORIENTAL MINDORO","Second Decile",161.41,134.47
+"ORIENTAL MINDORO","Third Decile",175.04,141.20
+"ORIENTAL MINDORO","Fourth Decile",184.10,148.08
+"ORIENTAL MINDORO","Fifth Decile",211.25,164.41
+"ORIENTAL MINDORO","Sixth Decile",202.09,152.93
+"ORIENTAL MINDORO","Seventh Decile",230.70,180.14
+"ORIENTAL MINDORO","Eighth Decile",257.96,160.88
+"ORIENTAL MINDORO","Ninth Decile",289.79,208.55
+"ORIENTAL MINDORO","Tenth Decile",575.22,366.32
+"PALAWAN (Excluding City of Puerto Princesa)","All Income Groups",166.80,123.77
+"PALAWAN (Excluding City of Puerto Princesa)","First Decile",109.33,88.12
+"PALAWAN (Excluding City of Puerto Princesa)","Second Decile",134.67,106.47
+"PALAWAN (Excluding City of Puerto Princesa)","Third Decile",142.89,114.45
+"PALAWAN (Excluding City of Puerto Princesa)","Fourth Decile",144.83,122.66
+"PALAWAN (Excluding City of Puerto Princesa)","Fifth Decile",128.88,113.58
+"PALAWAN (Excluding City of Puerto Princesa)","Sixth Decile",187.11,135.41
+"PALAWAN (Excluding City of Puerto Princesa)","Seventh Decile",187.57,138.83
+"PALAWAN (Excluding City of Puerto Princesa)","Eighth Decile",218.66,151.64
+"PALAWAN (Excluding City of Puerto Princesa)","Ninth Decile",280.11,172.42
+"PALAWAN (Excluding City of Puerto Princesa)","Tenth Decile",431.68,255.30
+"..City of Puerto Princesa","All Income Groups",265.77,193.18
+"..City of Puerto Princesa","First Decile",163.34,135.60
+"..City of Puerto Princesa","Second Decile",196.18,152.70
+"..City of Puerto Princesa","Third Decile",214.83,165.12
+"..City of Puerto Princesa","Fourth Decile",240.70,177.80
+"..City of Puerto Princesa","Fifth Decile",253.29,187.46
+"..City of Puerto Princesa","Sixth Decile",302.22,208.17
+"..City of Puerto Princesa","Seventh Decile",292.62,199.01
+"..City of Puerto Princesa","Eighth Decile",374.50,234.18
+"..City of Puerto Princesa","Ninth Decile",506.31,299.90
+"..City of Puerto Princesa","Tenth Decile",751.05,429.99
+"ROMBLON","All Income Groups",164.99,152.36
+"ROMBLON","First Decile",134.75,131.07
+"ROMBLON","Second Decile",153.38,145.83
+"ROMBLON","Third Decile",143.90,139.77
+"ROMBLON","Fourth Decile",147.04,141.61
+"ROMBLON","Fifth Decile",157.51,146.34
+"ROMBLON","Sixth Decile",152.60,137.79
+"ROMBLON","Seventh Decile",173.21,148.57
+"ROMBLON","Eighth Decile",200.89,170.75
+"ROMBLON","Ninth Decile",263.72,233.32
+"ROMBLON","Tenth Decile",618.50,443.08
+"REGION V - BICOL REGION","All Income Groups",204.10,157.02
+"REGION V - BICOL REGION","First Decile",137.18,115.43
+"REGION V - BICOL REGION","Second Decile",158.82,128.13
+"REGION V - BICOL REGION","Third Decile",176.74,138.50
+"REGION V - BICOL REGION","Fourth Decile",193.11,148.84
+"REGION V - BICOL REGION","Fifth Decile",192.50,148.11
+"REGION V - BICOL REGION","Sixth Decile",216.31,154.49
+"REGION V - BICOL REGION","Seventh Decile",230.64,171.45
+"REGION V - BICOL REGION","Eighth Decile",257.88,189.07
+"REGION V - BICOL REGION","Ninth Decile",369.53,243.52
+"REGION V - BICOL REGION","Tenth Decile",676.60,412.05
+"ALBAY","All Income Groups",215.44,175.40
+"ALBAY","First Decile",144.45,128.93
+"ALBAY","Second Decile",179.56,151.59
+"ALBAY","Third Decile",190.27,155.53
+"ALBAY","Fourth Decile",191.34,165.28
+"ALBAY","Fifth Decile",212.00,173.50
+"ALBAY","Sixth Decile",225.60,174.39
+"ALBAY","Seventh Decile",258.01,187.12
+"ALBAY","Eighth Decile",270.44,203.53
+"ALBAY","Ninth Decile",372.03,241.69
+"ALBAY","Tenth Decile",664.00,424.97
+"CAMARINES NORTE","All Income Groups",208.68,156.44
+"CAMARINES NORTE","First Decile",146.83,116.27
+"CAMARINES NORTE","Second Decile",173.91,138.45
+"CAMARINES NORTE","Third Decile",192.21,149.94
+"CAMARINES NORTE","Fourth Decile",180.69,149.10
+"CAMARINES NORTE","Fifth Decile",205.33,155.27
+"CAMARINES NORTE","Sixth Decile",220.87,162.71
+"CAMARINES NORTE","Seventh Decile",253.23,172.47
+"CAMARINES NORTE","Eighth Decile",246.18,167.73
+"CAMARINES NORTE","Ninth Decile",313.10,204.68
+"CAMARINES NORTE","Tenth Decile",496.63,282.00
+"CAMARINES SUR","All Income Groups",215.63,146.44
+"CAMARINES SUR","First Decile",133.10,99.65
+"CAMARINES SUR","Second Decile",156.84,114.40
+"CAMARINES SUR","Third Decile",175.54,118.97
+"CAMARINES SUR","Fourth Decile",197.91,128.76
+"CAMARINES SUR","Fifth Decile",194.17,129.78
+"CAMARINES SUR","Sixth Decile",229.00,144.05
+"CAMARINES SUR","Seventh Decile",259.56,158.11
+"CAMARINES SUR","Eighth Decile",328.47,223.55
+"CAMARINES SUR","Ninth Decile",497.19,308.05
+"CAMARINES SUR","Tenth Decile",754.28,413.87
+"CATANDUANES","All Income Groups",186.93,168.57
+"CATANDUANES","First Decile",128.89,118.50
+"CATANDUANES","Second Decile",142.54,132.96
+"CATANDUANES","Third Decile",158.82,144.02
+"CATANDUANES","Fourth Decile",160.67,150.84
+"CATANDUANES","Fifth Decile",177.18,163.99
+"CATANDUANES","Sixth Decile",194.79,158.43
+"CATANDUANES","Seventh Decile",206.67,187.18
+"CATANDUANES","Eighth Decile",255.41,226.10
+"CATANDUANES","Ninth Decile",372.38,305.69
+"CATANDUANES","Tenth Decile",671.12,490.72
+"MASBATE","All Income Groups",190.74,142.73
+"MASBATE","First Decile",142.79,121.47
+"MASBATE","Second Decile",153.82,123.34
+"MASBATE","Third Decile",163.89,124.81
+"MASBATE","Fourth Decile",185.80,145.00
+"MASBATE","Fifth Decile",185.54,133.89
+"MASBATE","Sixth Decile",212.23,155.49
+"MASBATE","Seventh Decile",199.09,151.48
+"MASBATE","Eighth Decile",220.93,158.07
+"MASBATE","Ninth Decile",258.97,195.93
+"MASBATE","Tenth Decile",537.80,354.43
+"SORSOGON","All Income Groups",177.12,164.11
+"SORSOGON","First Decile",135.25,130.95
+"SORSOGON","Second Decile",149.20,142.37
+"SORSOGON","Third Decile",161.44,150.81
+"SORSOGON","Fourth Decile",159.60,151.22
+"SORSOGON","Fifth Decile",170.70,161.23
+"SORSOGON","Sixth Decile",188.26,160.11
+"SORSOGON","Seventh Decile",180.29,171.72
+"SORSOGON","Eighth Decile",209.84,190.16
+"SORSOGON","Ninth Decile",258.62,219.62
+"SORSOGON","Tenth Decile",550.94,407.57
+"REGION VI - WESTERN VISAYAS","All Income Groups",230.47,182.83
+"REGION VI - WESTERN VISAYAS","First Decile",148.95,133.94
+"REGION VI - WESTERN VISAYAS","Second Decile",169.54,147.95
+"REGION VI - WESTERN VISAYAS","Third Decile",185.57,155.07
+"REGION VI - WESTERN VISAYAS","Fourth Decile",208.13,169.30
+"REGION VI - WESTERN VISAYAS","Fifth Decile",231.13,179.45
+"REGION VI - WESTERN VISAYAS","Sixth Decile",232.45,182.26
+"REGION VI - WESTERN VISAYAS","Seventh Decile",263.60,199.51
+"REGION VI - WESTERN VISAYAS","Eighth Decile",313.89,221.27
+"REGION VI - WESTERN VISAYAS","Ninth Decile",435.29,292.91
+"REGION VI - WESTERN VISAYAS","Tenth Decile",711.24,414.22
+"AKLAN","All Income Groups",247.92,203.57
+"AKLAN","First Decile",175.05,165.62
+"AKLAN","Second Decile",187.97,170.35
+"AKLAN","Third Decile",202.92,180.22
+"AKLAN","Fourth Decile",232.27,197.18
+"AKLAN","Fifth Decile",254.41,205.92
+"AKLAN","Sixth Decile",263.86,203.80
+"AKLAN","Seventh Decile",261.39,202.31
+"AKLAN","Eighth Decile",319.36,234.00
+"AKLAN","Ninth Decile",441.80,331.80
+"AKLAN","Tenth Decile",703.20,460.40
+"ANTIQUE","All Income Groups",214.50,163.32
+"ANTIQUE","First Decile",132.95,115.21
+"ANTIQUE","Second Decile",148.11,126.79
+"ANTIQUE","Third Decile",175.18,139.47
+"ANTIQUE","Fourth Decile",191.71,155.56
+"ANTIQUE","Fifth Decile",218.28,171.91
+"ANTIQUE","Sixth Decile",210.70,153.06
+"ANTIQUE","Seventh Decile",265.88,187.66
+"ANTIQUE","Eighth Decile",228.22,176.22
+"ANTIQUE","Ninth Decile",436.15,285.84
+"ANTIQUE","Tenth Decile",755.05,477.89
+"CAPIZ","All Income Groups",210.11,189.37
+"CAPIZ","First Decile",144.99,136.78
+"CAPIZ","Second Decile",168.52,148.38
+"CAPIZ","Third Decile",185.19,172.33
+"CAPIZ","Fourth Decile",208.49,197.39
+"CAPIZ","Fifth Decile",176.76,167.15
+"CAPIZ","Sixth Decile",221.59,198.40
+"CAPIZ","Seventh Decile",219.99,205.22
+"CAPIZ","Eighth Decile",266.90,233.90
+"CAPIZ","Ninth Decile",292.48,252.38
+"CAPIZ","Tenth Decile",551.74,392.06
+"ILOILO (Excluding City of Iloilo)","All Income Groups",219.48,165.67
+"ILOILO (Excluding City of Iloilo)","First Decile",142.03,132.58
+"ILOILO (Excluding City of Iloilo)","Second Decile",159.88,142.35
+"ILOILO (Excluding City of Iloilo)","Third Decile",175.95,141.30
+"ILOILO (Excluding City of Iloilo)","Fourth Decile",188.38,150.78
+"ILOILO (Excluding City of Iloilo)","Fifth Decile",218.50,158.82
+"ILOILO (Excluding City of Iloilo)","Sixth Decile",229.67,162.77
+"ILOILO (Excluding City of Iloilo)","Seventh Decile",260.14,171.12
+"ILOILO (Excluding City of Iloilo)","Eighth Decile",303.08,211.46
+"ILOILO (Excluding City of Iloilo)","Ninth Decile",416.35,275.56
+"ILOILO (Excluding City of Iloilo)","Tenth Decile",737.36,380.47
+"..City of Iloilo","All Income Groups",365.45,251.78
+"..City of Iloilo","First Decile",207.79,185.55
+"..City of Iloilo","Second Decile",248.62,202.21
+"..City of Iloilo","Third Decile",271.99,205.30
+"..City of Iloilo","Fourth Decile",327.04,234.35
+"..City of Iloilo","Fifth Decile",366.83,237.72
+"..City of Iloilo","Sixth Decile",356.70,245.52
+"..City of Iloilo","Seventh Decile",470.00,276.18
+"..City of Iloilo","Eighth Decile",513.67,338.36
+"..City of Iloilo","Ninth Decile",672.35,393.00
+"..City of Iloilo","Tenth Decile",1005.90,514.04
+"GUIMARAS","All Income Groups",224.92,210.89
+"GUIMARAS","First Decile",185.51,182.16
+"GUIMARAS","Second Decile",172.25,185.21
+"GUIMARAS","Third Decile",212.31,208.95
+"GUIMARAS","Fourth Decile",211.84,207.22
+"GUIMARAS","Fifth Decile",229.77,210.89
+"GUIMARAS","Sixth Decile",210.66,196.07
+"GUIMARAS","Seventh Decile",238.91,211.98
+"GUIMARAS","Eighth Decile",267.63,223.81
+"GUIMARAS","Ninth Decile",370.98,280.18
+"GUIMARAS","Tenth Decile",559.43,384.67
+"NEGROS ISLAND REGION (NIR)","All Income Groups",191.75,158.35
+"NEGROS ISLAND REGION (NIR)","First Decile",104.35,101.19
+"NEGROS ISLAND REGION (NIR)","Second Decile",132.45,115.73
+"NEGROS ISLAND REGION (NIR)","Third Decile",159.88,137.14
+"NEGROS ISLAND REGION (NIR)","Fourth Decile",175.23,150.65
+"NEGROS ISLAND REGION (NIR)","Fifth Decile",189.89,160.81
+"NEGROS ISLAND REGION (NIR)","Sixth Decile",217.34,163.77
+"NEGROS ISLAND REGION (NIR)","Seventh Decile",231.06,190.97
+"NEGROS ISLAND REGION (NIR)","Eighth Decile",283.80,197.87
+"NEGROS ISLAND REGION (NIR)","Ninth Decile",344.34,239.40
+"NEGROS ISLAND REGION (NIR)","Tenth Decile",586.90,391.95
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","All Income Groups",184.57,161.94
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","First Decile",120.53,111.81
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Second Decile",136.55,121.23
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Third Decile",163.75,142.31
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Fourth Decile",175.23,152.71
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Fifth Decile",185.09,160.60
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Sixth Decile",177.10,159.44
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Seventh Decile",205.29,179.09
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Eighth Decile",253.58,217.75
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Ninth Decile",228.42,199.57
+"NEGROS OCCIDENTAL (Excluding City of Bacolod)","Tenth Decile",537.52,407.46
+"..City of Bacolod","All Income Groups",304.22,251.12
+"..City of Bacolod","First Decile",181.40,170.89
+"..City of Bacolod","Second Decile",233.12,204.39
+"..City of Bacolod","Third Decile",259.92,227.76
+"..City of Bacolod","Fourth Decile",268.50,231.23
+"..City of Bacolod","Fifth Decile",309.20,250.41
+"..City of Bacolod","Sixth Decile",338.40,274.86
+"..City of Bacolod","Seventh Decile",333.70,288.15
+"..City of Bacolod","Eighth Decile",421.50,335.77
+"..City of Bacolod","Ninth Decile",479.40,371.50
+"..City of Bacolod","Tenth Decile",600.10,413.77
+"NEGROS ORIENTAL","All Income Groups",163.62,117.82
+"NEGROS ORIENTAL","First Decile",85.74,86.87
+"NEGROS ORIENTAL","Second Decile",107.20,96.16
+"NEGROS ORIENTAL","Third Decile",124.64,101.87
+"NEGROS ORIENTAL","Fourth Decile",147.18,112.80
+"NEGROS ORIENTAL","Fifth Decile",168.35,112.27
+"NEGROS ORIENTAL","Sixth Decile",178.56,127.12
+"NEGROS ORIENTAL","Seventh Decile",215.12,125.32
+"NEGROS ORIENTAL","Eighth Decile",310.53,146.66
+"NEGROS ORIENTAL","Ninth Decile",340.40,165.49
+"NEGROS ORIENTAL","Tenth Decile",680.00,347.35
+"SIQUIJOR","All Income Groups",240.86,175.87
+"SIQUIJOR","First Decile",166.97,148.81
+"SIQUIJOR","Second Decile",167.08,138.88
+"SIQUIJOR","Third Decile",185.87,147.64
+"SIQUIJOR","Fourth Decile",218.53,165.42
+"SIQUIJOR","Fifth Decile",192.32,143.66
+"SIQUIJOR","Sixth Decile",275.60,194.68
+"SIQUIJOR","Seventh Decile",271.69,189.52
+"SIQUIJOR","Eighth Decile",331.78,204.26
+"SIQUIJOR","Ninth Decile",406.66,231.23
+"SIQUIJOR","Tenth Decile",887.20,432.44
+"REGION VII - CENTRAL VISAYAS","All Income Groups",252.76,175.09
+"REGION VII - CENTRAL VISAYAS","First Decile",143.29,119.69
+"REGION VII - CENTRAL VISAYAS","Second Decile",181.81,138.27
+"REGION VII - CENTRAL VISAYAS","Third Decile",188.47,139.84
+"REGION VII - CENTRAL VISAYAS","Fourth Decile",224.09,160.60
+"REGION VII - CENTRAL VISAYAS","Fifth Decile",249.71,174.96
+"REGION VII - CENTRAL VISAYAS","Sixth Decile",279.58,181.18
+"REGION VII - CENTRAL VISAYAS","Seventh Decile",296.43,194.65
+"REGION VII - CENTRAL VISAYAS","Eighth Decile",360.40,230.74
+"REGION VII - CENTRAL VISAYAS","Ninth Decile",421.08,256.22
+"REGION VII - CENTRAL VISAYAS","Tenth Decile",689.00,375.89
+"BOHOL","All Income Groups",212.95,150.40
+"BOHOL","First Decile",121.94,116.28
+"BOHOL","Second Decile",151.06,122.93
+"BOHOL","Third Decile",179.49,135.91
+"BOHOL","Fourth Decile",190.98,130.42
+"BOHOL","Fifth Decile",202.79,143.35
+"BOHOL","Sixth Decile",230.43,145.93
+"BOHOL","Seventh Decile",270.63,160.78
+"BOHOL","Eighth Decile",285.90,179.04
+"BOHOL","Ninth Decile",345.22,220.10
+"BOHOL","Tenth Decile",733.72,359.70
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","All Income Groups",227.90,156.12
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","First Decile",144.24,116.98
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Second Decile",168.95,121.80
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Third Decile",180.20,137.28
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Fourth Decile",199.86,141.82
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Fifth Decile",228.88,143.50
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Sixth Decile",256.79,171.38
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Seventh Decile",261.72,169.12
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Eighth Decile",313.98,194.68
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Ninth Decile",351.39,221.88
+"CEBU (Excluding City of Cebu, City of Lapu-Lapu, City of Mandaue)","Tenth Decile",614.91,341.96
+"..City of Cebu","All Income Groups",315.20,213.45
+"..City of Cebu","First Decile",197.70,155.62
+"..City of Cebu","Second Decile",234.20,174.95
+"..City of Cebu","Third Decile",276.27,202.86
+"..City of Cebu","Fourth Decile",286.40,199.75
+"..City of Cebu","Fifth Decile",306.31,214.57
+"..City of Cebu","Sixth Decile",346.31,214.16
+"..City of Cebu","Seventh Decile",388.90,237.68
+"..City of Cebu","Eighth Decile",395.63,237.00
+"..City of Cebu","Ninth Decile",449.20,256.22
+"..City of Cebu","Tenth Decile",625.72,375.79
+"..City of Lapu-Lapu","All Income Groups",345.21,242.74
+"..City of Lapu-Lapu","First Decile",194.78,166.91
+"..City of Lapu-Lapu","Second Decile",239.29,189.62
+"..City of Lapu-Lapu","Third Decile",290.24,217.99
+"..City of Lapu-Lapu","Fourth Decile",301.44,228.37
+"..City of Lapu-Lapu","Fifth Decile",342.32,235.45
+"..City of Lapu-Lapu","Sixth Decile",389.29,253.98
+"..City of Lapu-Lapu","Seventh Decile",440.78,286.38
+"..City of Lapu-Lapu","Eighth Decile",441.59,295.90
+"..City of Lapu-Lapu","Ninth Decile",547.00,371.02
+"..City of Lapu-Lapu","Tenth Decile",766.46,467.74
+"..City of Mandaue","All Income Groups",340.51,238.66
+"..City of Mandaue","First Decile",193.14,167.37
+"..City of Mandaue","Second Decile",251.09,210.75
+"..City of Mandaue","Third Decile",280.00,225.57
+"..City of Mandaue","Fourth Decile",349.80,236.37
+"..City of Mandaue","Fifth Decile",351.00,237.39
+"..City of Mandaue","Sixth Decile",375.54,249.51
+"..City of Mandaue","Seventh Decile",394.87,257.60
+"..City of Mandaue","Eighth Decile",494.64,288.25
+"..City of Mandaue","Ninth Decile",496.34,285.02
+"..City of Mandaue","Tenth Decile",721.00,400.91
+"REGION VIII - EASTERN VISAYAS","All Income Groups",189.97,153.57
+"REGION VIII - EASTERN VISAYAS","First Decile",124.28,111.50
+"REGION VIII - EASTERN VISAYAS","Second Decile",149.21,131.12
+"REGION VIII - EASTERN VISAYAS","Third Decile",162.50,135.58
+"REGION VIII - EASTERN VISAYAS","Fourth Decile",170.71,144.25
+"REGION VIII - EASTERN VISAYAS","Fifth Decile",191.46,155.38
+"REGION VIII - EASTERN VISAYAS","Sixth Decile",205.94,156.23
+"REGION VIII - EASTERN VISAYAS","Seventh Decile",206.07,161.27
+"REGION VIII - EASTERN VISAYAS","Eighth Decile",236.10,177.33
+"REGION VIII - EASTERN VISAYAS","Ninth Decile",346.38,236.04
+"REGION VIII - EASTERN VISAYAS","Tenth Decile",661.50,405.90
+"EASTERN SAMAR","All Income Groups",178.06,155.25
+"EASTERN SAMAR","First Decile",121.30,120.70
+"EASTERN SAMAR","Second Decile",146.43,133.01
+"EASTERN SAMAR","Third Decile",154.07,141.72
+"EASTERN SAMAR","Fourth Decile",168.13,147.92
+"EASTERN SAMAR","Fifth Decile",173.65,142.24
+"EASTERN SAMAR","Sixth Decile",183.32,156.20
+"EASTERN SAMAR","Seventh Decile",181.13,154.45
+"EASTERN SAMAR","Eighth Decile",230.61,180.23
+"EASTERN SAMAR","Ninth Decile",294.54,242.99
+"EASTERN SAMAR","Tenth Decile",585.19,398.81
+"LEYTE (Excluding City of Tacloban)","All Income Groups",181.39,148.85
+"LEYTE (Excluding City of Tacloban)","First Decile",124.09,111.26
+"LEYTE (Excluding City of Tacloban)","Second Decile",146.35,125.66
+"LEYTE (Excluding City of Tacloban)","Third Decile",148.23,131.02
+"LEYTE (Excluding City of Tacloban)","Fourth Decile",166.87,147.47
+"LEYTE (Excluding City of Tacloban)","Fifth Decile",186.80,152.17
+"LEYTE (Excluding City of Tacloban)","Sixth Decile",183.17,150.04
+"LEYTE (Excluding City of Tacloban)","Seventh Decile",203.77,155.60
+"LEYTE (Excluding City of Tacloban)","Eighth Decile",221.30,157.61
+"LEYTE (Excluding City of Tacloban)","Ninth Decile",323.00,216.10
+"LEYTE (Excluding City of Tacloban)","Tenth Decile",563.81,400.31
+"..City of Tacloban","All Income Groups",283.68,223.04
+"..City of Tacloban","First Decile",166.56,154.87
+"..City of Tacloban","Second Decile",200.70,175.58
+"..City of Tacloban","Third Decile",225.00,184.01
+"..City of Tacloban","Fourth Decile",234.73,199.13
+"..City of Tacloban","Fifth Decile",258.02,201.76
+"..City of Tacloban","Sixth Decile",300.00,245.71
+"..City of Tacloban","Seventh Decile",334.00,249.04
+"..City of Tacloban","Eighth Decile",467.60,344.78
+"..City of Tacloban","Ninth Decile",626.83,405.80
+"..City of Tacloban","Tenth Decile",964.62,624.94
+"NORTHERN SAMAR","All Income Groups",219.05,146.51
+"NORTHERN SAMAR","First Decile",138.65,112.57
+"NORTHERN SAMAR","Second Decile",166.43,124.91
+"NORTHERN SAMAR","Third Decile",181.83,128.41
+"NORTHERN SAMAR","Fourth Decile",211.71,140.64
+"NORTHERN SAMAR","Fifth Decile",217.11,135.83
+"NORTHERN SAMAR","Sixth Decile",248.73,155.18
+"NORTHERN SAMAR","Seventh Decile",231.77,152.11
+"NORTHERN SAMAR","Eighth Decile",300.19,170.17
+"NORTHERN SAMAR","Ninth Decile",360.24,194.18
+"NORTHERN SAMAR","Tenth Decile",676.11,315.69
+"SAMAR","All Income Groups",164.38,142.10
+"SAMAR","First Decile",111.53,102.55
+"SAMAR","Second Decile",127.18,114.69
+"SAMAR","Third Decile",133.80,122.69
+"SAMAR","Fourth Decile",162.20,136.22
+"SAMAR","Fifth Decile",153.10,135.33
+"SAMAR","Sixth Decile",172.38,146.10
+"SAMAR","Seventh Decile",186.33,145.59
+"SAMAR","Eighth Decile",203.99,164.60
+"SAMAR","Ninth Decile",256.76,197.10
+"SAMAR","Tenth Decile",633.49,393.96
+"SOUTHERN LEYTE","All Income Groups",221.21,184.53
+"SOUTHERN LEYTE","First Decile",167.05,146.78
+"SOUTHERN LEYTE","Second Decile",177.29,152.86
+"SOUTHERN LEYTE","Third Decile",203.66,170.12
+"SOUTHERN LEYTE","Fourth Decile",203.93,177.51
+"SOUTHERN LEYTE","Fifth Decile",215.24,178.09
+"SOUTHERN LEYTE","Sixth Decile",204.56,172.67
+"SOUTHERN LEYTE","Seventh Decile",237.66,206.56
+"SOUTHERN LEYTE","Eighth Decile",295.64,215.61
+"SOUTHERN LEYTE","Ninth Decile",390.74,272.84
+"SOUTHERN LEYTE","Tenth Decile",631.85,373.62
+"BILIRAN","All Income Groups",208.88,160.55
+"BILIRAN","First Decile",151.40,127.27
+"BILIRAN","Second Decile",177.32,143.05
+"BILIRAN","Third Decile",189.88,148.33
+"BILIRAN","Fourth Decile",194.52,149.70
+"BILIRAN","Fifth Decile",209.36,147.21
+"BILIRAN","Sixth Decile",194.15,150.40
+"BILIRAN","Seventh Decile",215.51,155.69
+"BILIRAN","Eighth Decile",258.44,184.35
+"BILIRAN","Ninth Decile",443.50,290.42
+"BILIRAN","Tenth Decile",782.14,441.17
+"REGION IX - ZAMBOANGA PENINSULA","All Income Groups",189.05,155.73
+"REGION IX - ZAMBOANGA PENINSULA","First Decile",115.59,104.68
+"REGION IX - ZAMBOANGA PENINSULA","Second Decile",136.54,118.14
+"REGION IX - ZAMBOANGA PENINSULA","Third Decile",154.32,130.62
+"REGION IX - ZAMBOANGA PENINSULA","Fourth Decile",161.44,136.65
+"REGION IX - ZAMBOANGA PENINSULA","Fifth Decile",178.65,152.53
+"REGION IX - ZAMBOANGA PENINSULA","Sixth Decile",203.00,165.67
+"REGION IX - ZAMBOANGA PENINSULA","Seventh Decile",226.68,179.43
+"REGION IX - ZAMBOANGA PENINSULA","Eighth Decile",246.85,202.52
+"REGION IX - ZAMBOANGA PENINSULA","Ninth Decile",296.92,232.95
+"REGION IX - ZAMBOANGA PENINSULA","Tenth Decile",590.85,413.45
+"ZAMBOANGA DEL NORTE","All Income Groups",165.02,138.91
+"ZAMBOANGA DEL NORTE","First Decile",122.30,110.59
+"ZAMBOANGA DEL NORTE","Second Decile",134.41,112.09
+"ZAMBOANGA DEL NORTE","Third Decile",148.40,124.58
+"ZAMBOANGA DEL NORTE","Fourth Decile",162.11,132.46
+"ZAMBOANGA DEL NORTE","Fifth Decile",160.28,132.92
+"ZAMBOANGA DEL NORTE","Sixth Decile",177.58,143.36
+"ZAMBOANGA DEL NORTE","Seventh Decile",178.75,144.82
+"ZAMBOANGA DEL NORTE","Eighth Decile",204.03,157.59
+"ZAMBOANGA DEL NORTE","Ninth Decile",266.73,197.95
+"ZAMBOANGA DEL NORTE","Tenth Decile",530.50,404.18
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","All Income Groups",153.72,124.87
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","First Decile",81.10,81.98
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Second Decile",114.15,101.62
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Third Decile",133.81,114.18
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Fourth Decile",131.84,103.16
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Fifth Decile",150.18,114.05
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Sixth Decile",164.38,132.56
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Seventh Decile",167.99,135.42
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Eighth Decile",201.60,150.45
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Ninth Decile",278.65,180.67
+"ZAMBOANGA DEL SUR (Excluding City of Zamboanga)","Tenth Decile",600.00,346.69
+"..City of Zamboanga","All Income Groups",248.54,215.08
+"..City of Zamboanga","First Decile",198.39,165.97
+"..City of Zamboanga","Second Decile",208.52,176.26
+"..City of Zamboanga","Third Decile",232.41,195.74
+"..City of Zamboanga","Fourth Decile",239.62,202.03
+"..City of Zamboanga","Fifth Decile",241.03,210.53
+"..City of Zamboanga","Sixth Decile",261.30,226.09
+"..City of Zamboanga","Seventh Decile",253.79,218.41
+"..City of Zamboanga","Eighth Decile",273.91,244.39
+"..City of Zamboanga","Ninth Decile",307.47,262.39
+"..City of Zamboanga","Tenth Decile",509.40,427.38
+"ZAMBOANGA SIBUGAY","All Income Groups",167.19,145.97
+"ZAMBOANGA SIBUGAY","First Decile",121.22,110.36
+"ZAMBOANGA SIBUGAY","Second Decile",133.97,118.53
+"ZAMBOANGA SIBUGAY","Third Decile",140.77,123.34
+"ZAMBOANGA SIBUGAY","Fourth Decile",144.80,132.04
+"ZAMBOANGA SIBUGAY","Fifth Decile",149.68,135.16
+"ZAMBOANGA SIBUGAY","Sixth Decile",170.20,140.02
+"ZAMBOANGA SIBUGAY","Seventh Decile",193.48,159.58
+"ZAMBOANGA SIBUGAY","Eighth Decile",228.58,187.28
+"ZAMBOANGA SIBUGAY","Ninth Decile",319.93,248.98
+"ZAMBOANGA SIBUGAY","Tenth Decile",739.46,446.35
+"City of Isabela","All Income Groups",243.87,176.89
+"City of Isabela","First Decile",190.20,154.56
+"City of Isabela","Second Decile",209.17,150.91
+"City of Isabela","Third Decile",222.70,157.37
+"City of Isabela","Fourth Decile",204.30,168.22
+"City of Isabela","Fifth Decile",224.86,168.22
+"City of Isabela","Sixth Decile",234.74,159.55
+"City of Isabela","Seventh Decile",229.52,171.02
+"City of Isabela","Eighth Decile",277.22,214.84
+"City of Isabela","Ninth Decile",412.50,289.41
+"City of Isabela","Tenth Decile",626.15,342.76
+"REGION X - NORTHERN MINDANAO","All Income Groups",212.18,154.65
+"REGION X - NORTHERN MINDANAO","First Decile",130.14,103.32
+"REGION X - NORTHERN MINDANAO","Second Decile",155.69,121.05
+"REGION X - NORTHERN MINDANAO","Third Decile",174.34,132.71
+"REGION X - NORTHERN MINDANAO","Fourth Decile",186.90,142.66
+"REGION X - NORTHERN MINDANAO","Fifth Decile",209.61,149.38
+"REGION X - NORTHERN MINDANAO","Sixth Decile",231.64,158.55
+"REGION X - NORTHERN MINDANAO","Seventh Decile",273.48,174.77
+"REGION X - NORTHERN MINDANAO","Eighth Decile",293.15,193.98
+"REGION X - NORTHERN MINDANAO","Ninth Decile",376.92,241.49
+"REGION X - NORTHERN MINDANAO","Tenth Decile",681.44,410.19
+"BUKIDNON","All Income Groups",189.95,118.84
+"BUKIDNON","First Decile",125.04,95.74
+"BUKIDNON","Second Decile",139.92,96.90
+"BUKIDNON","Third Decile",153.25,107.80
+"BUKIDNON","Fourth Decile",167.45,110.88
+"BUKIDNON","Fifth Decile",191.28,122.20
+"BUKIDNON","Sixth Decile",216.76,121.23
+"BUKIDNON","Seventh Decile",218.84,133.28
+"BUKIDNON","Eighth Decile",259.85,135.47
+"BUKIDNON","Ninth Decile",295.36,142.85
+"BUKIDNON","Tenth Decile",585.15,260.67
+"CAMIGUIN","All Income Groups",229.13,174.70
+"CAMIGUIN","First Decile",161.54,136.58
+"CAMIGUIN","Second Decile",185.92,150.61
+"CAMIGUIN","Third Decile",179.38,153.17
+"CAMIGUIN","Fourth Decile",217.39,166.92
+"CAMIGUIN","Fifth Decile",229.58,166.17
+"CAMIGUIN","Sixth Decile",212.27,154.93
+"CAMIGUIN","Seventh Decile",264.29,211.71
+"CAMIGUIN","Eighth Decile",247.94,181.40
+"CAMIGUIN","Ninth Decile",478.17,314.52
+"CAMIGUIN","Tenth Decile",747.53,409.77
+"LANAO DEL NORTE (Excluding City of Iligan)","All Income Groups",169.29,136.91
+"LANAO DEL NORTE (Excluding City of Iligan)","First Decile",115.13,96.26
+"LANAO DEL NORTE (Excluding City of Iligan)","Second Decile",131.30,107.72
+"LANAO DEL NORTE (Excluding City of Iligan)","Third Decile",142.20,113.07
+"LANAO DEL NORTE (Excluding City of Iligan)","Fourth Decile",162.96,129.63
+"LANAO DEL NORTE (Excluding City of Iligan)","Fifth Decile",164.99,135.44
+"LANAO DEL NORTE (Excluding City of Iligan)","Sixth Decile",169.03,129.92
+"LANAO DEL NORTE (Excluding City of Iligan)","Seventh Decile",178.86,144.88
+"LANAO DEL NORTE (Excluding City of Iligan)","Eighth Decile",218.54,168.65
+"LANAO DEL NORTE (Excluding City of Iligan)","Ninth Decile",279.04,206.95
+"LANAO DEL NORTE (Excluding City of Iligan)","Tenth Decile",688.80,450.46
+"..City of Iligan","All Income Groups",275.37,196.84
+"..City of Iligan","First Decile",146.25,112.51
+"..City of Iligan","Second Decile",202.89,154.07
+"..City of Iligan","Third Decile",192.89,154.94
+"..City of Iligan","Fourth Decile",247.53,186.58
+"..City of Iligan","Fifth Decile",251.18,181.08
+"..City of Iligan","Sixth Decile",313.80,214.03
+"..City of Iligan","Seventh Decile",343.77,235.87
+"..City of Iligan","Eighth Decile",405.60,291.81
+"..City of Iligan","Ninth Decile",483.10,338.51
+"..City of Iligan","Tenth Decile",886.81,575.12
+"MISAMIS OCCIDENTAL","All Income Groups",192.58,175.24
+"MISAMIS OCCIDENTAL","First Decile",123.53,116.53
+"MISAMIS OCCIDENTAL","Second Decile",155.69,146.91
+"MISAMIS OCCIDENTAL","Third Decile",154.58,146.98
+"MISAMIS OCCIDENTAL","Fourth Decile",173.08,156.57
+"MISAMIS OCCIDENTAL","Fifth Decile",191.27,180.00
+"MISAMIS OCCIDENTAL","Sixth Decile",207.86,190.12
+"MISAMIS OCCIDENTAL","Seventh Decile",202.02,174.43
+"MISAMIS OCCIDENTAL","Eighth Decile",252.74,227.12
+"MISAMIS OCCIDENTAL","Ninth Decile",400.39,338.85
+"MISAMIS OCCIDENTAL","Tenth Decile",750.87,547.82
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","All Income Groups",215.11,153.10
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","First Decile",146.40,113.37
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Second Decile",169.33,128.87
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Third Decile",191.41,139.35
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Fourth Decile",188.57,136.16
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Fifth Decile",212.66,151.54
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Sixth Decile",207.57,147.73
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Seventh Decile",268.99,167.71
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Eighth Decile",264.77,181.46
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Ninth Decile",381.80,246.16
+"MISAMIS ORIENTAL (Excluding City of Cagayan de Oro)","Tenth Decile",609.38,354.56
+"..City of Cagayan de Oro","All Income Groups",293.93,209.24
+"..City of Cagayan de Oro","First Decile",177.51,146.01
+"..City of Cagayan de Oro","Second Decile",203.62,157.06
+"..City of Cagayan de Oro","Third Decile",232.43,178.01
+"..City of Cagayan de Oro","Fourth Decile",260.00,180.73
+"..City of Cagayan de Oro","Fifth Decile",289.20,209.31
+"..City of Cagayan de Oro","Sixth Decile",351.24,237.77
+"..City of Cagayan de Oro","Seventh Decile",362.28,227.99
+"..City of Cagayan de Oro","Eighth Decile",342.26,242.70
+"..City of Cagayan de Oro","Ninth Decile",471.20,323.39
+"..City of Cagayan de Oro","Tenth Decile",774.00,525.69
+"REGION XI - DAVAO REGION","All Income Groups",222.96,160.15
+"REGION XI - DAVAO REGION","First Decile",131.35,107.03
+"REGION XI - DAVAO REGION","Second Decile",161.96,127.82
+"REGION XI - DAVAO REGION","Third Decile",174.01,137.52
+"REGION XI - DAVAO REGION","Fourth Decile",196.22,146.49
+"REGION XI - DAVAO REGION","Fifth Decile",222.02,158.85
+"REGION XI - DAVAO REGION","Sixth Decile",250.45,166.06
+"REGION XI - DAVAO REGION","Seventh Decile",267.69,179.33
+"REGION XI - DAVAO REGION","Eighth Decile",323.29,201.48
+"REGION XI - DAVAO REGION","Ninth Decile",426.79,250.87
+"REGION XI - DAVAO REGION","Tenth Decile",694.31,366.38
+"DAVAO DEL NORTE","All Income Groups",210.33,185.46
+"DAVAO DEL NORTE","First Decile",145.80,137.46
+"DAVAO DEL NORTE","Second Decile",170.89,156.18
+"DAVAO DEL NORTE","Third Decile",184.41,168.62
+"DAVAO DEL NORTE","Fourth Decile",202.93,185.20
+"DAVAO DEL NORTE","Fifth Decile",217.37,177.54
+"DAVAO DEL NORTE","Sixth Decile",209.07,189.05
+"DAVAO DEL NORTE","Seventh Decile",240.07,213.70
+"DAVAO DEL NORTE","Eighth Decile",268.96,220.18
+"DAVAO DEL NORTE","Ninth Decile",301.12,251.34
+"DAVAO DEL NORTE","Tenth Decile",485.30,379.73
+"DAVAO DEL SUR (Excluding City of Davao)","All Income Groups",213.23,148.83
+"DAVAO DEL SUR (Excluding City of Davao)","First Decile",129.05,103.35
+"DAVAO DEL SUR (Excluding City of Davao)","Second Decile",162.74,128.83
+"DAVAO DEL SUR (Excluding City of Davao)","Third Decile",167.85,126.01
+"DAVAO DEL SUR (Excluding City of Davao)","Fourth Decile",184.72,130.07
+"DAVAO DEL SUR (Excluding City of Davao)","Fifth Decile",213.57,152.88
+"DAVAO DEL SUR (Excluding City of Davao)","Sixth Decile",244.71,162.17
+"DAVAO DEL SUR (Excluding City of Davao)","Seventh Decile",239.18,164.73
+"DAVAO DEL SUR (Excluding City of Davao)","Eighth Decile",277.80,160.13
+"DAVAO DEL SUR (Excluding City of Davao)","Ninth Decile",345.90,220.39
+"DAVAO DEL SUR (Excluding City of Davao)","Tenth Decile",626.01,298.79
+"..City of Davao","All Income Groups",291.64,181.52
+"..City of Davao","First Decile",128.71,103.05
+"..City of Davao","Second Decile",181.04,133.98
+"..City of Davao","Third Decile",212.97,159.42
+"..City of Davao","Fourth Decile",257.15,173.29
+"..City of Davao","Fifth Decile",285.11,183.09
+"..City of Davao","Sixth Decile",329.98,203.21
+"..City of Davao","Seventh Decile",359.17,214.69
+"..City of Davao","Eighth Decile",453.91,258.70
+"..City of Davao","Ninth Decile",492.44,281.62
+"..City of Davao","Tenth Decile",857.97,429.29
+"DAVAO ORIENTAL","All Income Groups",167.40,133.83
+"DAVAO ORIENTAL","First Decile",140.37,119.42
+"DAVAO ORIENTAL","Second Decile",142.08,121.27
+"DAVAO ORIENTAL","Third Decile",153.51,128.37
+"DAVAO ORIENTAL","Fourth Decile",148.11,123.74
+"DAVAO ORIENTAL","Fifth Decile",167.21,134.42
+"DAVAO ORIENTAL","Sixth Decile",160.59,127.50
+"DAVAO ORIENTAL","Seventh Decile",171.23,133.27
+"DAVAO ORIENTAL","Eighth Decile",195.22,143.26
+"DAVAO ORIENTAL","Ninth Decile",239.30,162.37
+"DAVAO ORIENTAL","Tenth Decile",449.00,265.86
+"DAVAO DE ORO","All Income Groups",213.21,133.78
+"DAVAO DE ORO","First Decile",141.89,107.62
+"DAVAO DE ORO","Second Decile",164.60,118.10
+"DAVAO DE ORO","Third Decile",171.95,122.85
+"DAVAO DE ORO","Fourth Decile",197.71,130.17
+"DAVAO DE ORO","Fifth Decile",212.57,131.32
+"DAVAO DE ORO","Sixth Decile",229.13,133.58
+"DAVAO DE ORO","Seventh Decile",228.61,136.46
+"DAVAO DE ORO","Eighth Decile",258.39,153.29
+"DAVAO DE ORO","Ninth Decile",319.40,180.07
+"DAVAO DE ORO","Tenth Decile",621.00,323.32
+"DAVAO OCCIDENTAL","All Income Groups",158.05,125.12
+"DAVAO OCCIDENTAL","First Decile",113.33,89.77
+"DAVAO OCCIDENTAL","Second Decile",134.36,111.07
+"DAVAO OCCIDENTAL","Third Decile",137.92,110.25
+"DAVAO OCCIDENTAL","Fourth Decile",143.92,113.28
+"DAVAO OCCIDENTAL","Fifth Decile",164.82,130.89
+"DAVAO OCCIDENTAL","Sixth Decile",172.71,135.44
+"DAVAO OCCIDENTAL","Seventh Decile",171.96,128.95
+"DAVAO OCCIDENTAL","Eighth Decile",177.82,130.18
+"DAVAO OCCIDENTAL","Ninth Decile",235.16,168.50
+"DAVAO OCCIDENTAL","Tenth Decile",456.21,284.98
+"REGION XII - SOCCSKSARGEN2/","All Income Groups",190.41,156.56
+"REGION XII - SOCCSKSARGEN2/","First Decile",106.84,104.56
+"REGION XII - SOCCSKSARGEN2/","Second Decile",134.49,122.76
+"REGION XII - SOCCSKSARGEN2/","Third Decile",149.40,134.69
+"REGION XII - SOCCSKSARGEN2/","Fourth Decile",165.75,141.66
+"REGION XII - SOCCSKSARGEN2/","Fifth Decile",186.86,152.99
+"REGION XII - SOCCSKSARGEN2/","Sixth Decile",209.02,161.45
+"REGION XII - SOCCSKSARGEN2/","Seventh Decile",228.19,178.60
+"REGION XII - SOCCSKSARGEN2/","Eighth Decile",270.13,198.06
+"REGION XII - SOCCSKSARGEN2/","Ninth Decile",332.06,227.39
+"REGION XII - SOCCSKSARGEN2/","Tenth Decile",641.77,388.06
+"COTABATO","All Income Groups",209.16,163.36
+"COTABATO","First Decile",114.42,118.27
+"COTABATO","Second Decile",151.69,131.51
+"COTABATO","Third Decile",156.66,136.38
+"COTABATO","Fourth Decile",181.72,151.75
+"COTABATO","Fifth Decile",209.25,152.99
+"COTABATO","Sixth Decile",233.28,156.46
+"COTABATO","Seventh Decile",247.86,187.33
+"COTABATO","Eighth Decile",295.77,198.06
+"COTABATO","Ninth Decile",409.29,250.65
+"COTABATO","Tenth Decile",721.97,394.46
+"SOUTH COTABATO (Excluding City of General Santos)","All Income Groups",185.05,154.03
+"SOUTH COTABATO (Excluding City of General Santos)","First Decile",106.31,97.05
+"SOUTH COTABATO (Excluding City of General Santos)","Second Decile",137.11,120.26
+"SOUTH COTABATO (Excluding City of General Santos)","Third Decile",152.20,129.94
+"SOUTH COTABATO (Excluding City of General Santos)","Fourth Decile",171.91,145.74
+"SOUTH COTABATO (Excluding City of General Santos)","Fifth Decile",192.47,153.27
+"SOUTH COTABATO (Excluding City of General Santos)","Sixth Decile",195.25,163.35
+"SOUTH COTABATO (Excluding City of General Santos)","Seventh Decile",218.56,176.28
+"SOUTH COTABATO (Excluding City of General Santos)","Eighth Decile",262.29,208.23
+"SOUTH COTABATO (Excluding City of General Santos)","Ninth Decile",308.56,224.07
+"SOUTH COTABATO (Excluding City of General Santos)","Tenth Decile",534.42,354.75
+"..City of General Santos","All Income Groups",242.09,194.81
+"..City of General Santos","First Decile",149.62,136.72
+"..City of General Santos","Second Decile",176.49,154.34
+"..City of General Santos","Third Decile",195.78,176.83
+"..City of General Santos","Fourth Decile",197.77,172.45
+"..City of General Santos","Fifth Decile",235.35,188.00
+"..City of General Santos","Sixth Decile",248.99,199.40
+"..City of General Santos","Seventh Decile",280.97,230.70
+"..City of General Santos","Eighth Decile",331.51,223.73
+"..City of General Santos","Ninth Decile",419.65,304.92
+"..City of General Santos","Tenth Decile",839.20,466.66
+"SULTAN KUDARAT","All Income Groups",162.08,140.59
+"SULTAN KUDARAT","First Decile",98.86,97.54
+"SULTAN KUDARAT","Second Decile",116.06,110.17
+"SULTAN KUDARAT","Third Decile",130.12,117.29
+"SULTAN KUDARAT","Fourth Decile",142.61,134.72
+"SULTAN KUDARAT","Fifth Decile",154.06,129.27
+"SULTAN KUDARAT","Sixth Decile",177.70,141.16
+"SULTAN KUDARAT","Seventh Decile",183.36,150.44
+"SULTAN KUDARAT","Eighth Decile",228.55,181.96
+"SULTAN KUDARAT","Ninth Decile",282.80,190.60
+"SULTAN KUDARAT","Tenth Decile",614.06,365.00
+"SARANGANI","All Income Groups",155.59,134.38
+"SARANGANI","First Decile",95.41,94.97
+"SARANGANI","Second Decile",123.37,109.01
+"SARANGANI","Third Decile",131.74,121.06
+"SARANGANI","Fourth Decile",138.46,124.83
+"SARANGANI","Fifth Decile",152.24,132.52
+"SARANGANI","Sixth Decile",170.39,135.91
+"SARANGANI","Seventh Decile",174.31,143.40
+"SARANGANI","Eighth Decile",199.74,158.74
+"SARANGANI","Ninth Decile",268.37,205.03
+"SARANGANI","Tenth Decile",427.76,286.31
+"CARAGA","All Income Groups",195.85,167.41
+"CARAGA","First Decile",125.37,119.86
+"CARAGA","Second Decile",150.25,138.26
+"CARAGA","Third Decile",167.70,147.53
+"CARAGA","Fourth Decile",175.29,156.27
+"CARAGA","Fifth Decile",191.79,164.88
+"CARAGA","Sixth Decile",210.06,172.83
+"CARAGA","Seventh Decile",214.24,178.15
+"CARAGA","Eighth Decile",256.24,200.98
+"CARAGA","Ninth Decile",329.16,245.33
+"CARAGA","Tenth Decile",641.39,420.60
+"AGUSAN DEL NORTE (Excluding City of Butuan)","All Income Groups",187.50,172.29
+"AGUSAN DEL NORTE (Excluding City of Butuan)","First Decile",110.37,114.48
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Second Decile",143.51,136.30
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Third Decile",142.29,140.71
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Fourth Decile",161.34,160.78
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Fifth Decile",189.61,184.81
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Sixth Decile",202.45,177.94
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Seventh Decile",221.07,204.90
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Eighth Decile",253.60,211.68
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Ninth Decile",319.74,246.26
+"AGUSAN DEL NORTE (Excluding City of Butuan)","Tenth Decile",608.34,392.66
+"..City of Butuan","All Income Groups",245.28,216.23
+"..City of Butuan","First Decile",123.06,118.06
+"..City of Butuan","Second Decile",164.17,145.83
+"..City of Butuan","Third Decile",190.14,173.86
+"..City of Butuan","Fourth Decile",201.38,197.62
+"..City of Butuan","Fifth Decile",232.13,200.44
+"..City of Butuan","Sixth Decile",252.43,218.53
+"..City of Butuan","Seventh Decile",313.13,267.23
+"..City of Butuan","Eighth Decile",415.99,328.84
+"..City of Butuan","Ninth Decile",551.22,395.56
+"..City of Butuan","Tenth Decile",920.00,607.27
+"AGUSAN DEL SUR","All Income Groups",163.52,153.83
+"AGUSAN DEL SUR","First Decile",115.06,113.97
+"AGUSAN DEL SUR","Second Decile",142.09,131.17
+"AGUSAN DEL SUR","Third Decile",141.88,135.16
+"AGUSAN DEL SUR","Fourth Decile",151.08,141.44
+"AGUSAN DEL SUR","Fifth Decile",162.17,153.73
+"AGUSAN DEL SUR","Sixth Decile",175.03,159.40
+"AGUSAN DEL SUR","Seventh Decile",180.56,169.82
+"AGUSAN DEL SUR","Eighth Decile",185.70,173.12
+"AGUSAN DEL SUR","Ninth Decile",238.94,214.92
+"AGUSAN DEL SUR","Tenth Decile",518.55,391.42
+"SURIGAO DEL NORTE","All Income Groups",232.32,159.79
+"SURIGAO DEL NORTE","First Decile",157.26,118.00
+"SURIGAO DEL NORTE","Second Decile",187.36,130.32
+"SURIGAO DEL NORTE","Third Decile",211.35,145.39
+"SURIGAO DEL NORTE","Fourth Decile",201.82,146.98
+"SURIGAO DEL NORTE","Fifth Decile",235.67,163.87
+"SURIGAO DEL NORTE","Sixth Decile",217.81,161.56
+"SURIGAO DEL NORTE","Seventh Decile",269.51,174.02
+"SURIGAO DEL NORTE","Eighth Decile",309.61,199.10
+"SURIGAO DEL NORTE","Ninth Decile",422.31,253.69
+"SURIGAO DEL NORTE","Tenth Decile",677.00,422.51
+"SURIGAO DEL SUR","All Income Groups",192.18,174.16
+"SURIGAO DEL SUR","First Decile",149.06,140.36
+"SURIGAO DEL SUR","Second Decile",161.04,150.53
+"SURIGAO DEL SUR","Third Decile",180.53,164.92
+"SURIGAO DEL SUR","Fourth Decile",185.08,166.35
+"SURIGAO DEL SUR","Fifth Decile",189.55,171.51
+"SURIGAO DEL SUR","Sixth Decile",202.75,184.20
+"SURIGAO DEL SUR","Seventh Decile",198.34,178.38
+"SURIGAO DEL SUR","Eighth Decile",219.19,193.63
+"SURIGAO DEL SUR","Ninth Decile",242.91,215.27
+"SURIGAO DEL SUR","Tenth Decile",504.18,318.70
+"DINAGAT ISLANDS","All Income Groups",190.68,136.85
+"DINAGAT ISLANDS","First Decile",121.22,100.15
+"DINAGAT ISLANDS","Second Decile",143.52,114.26
+"DINAGAT ISLANDS","Third Decile",167.77,116.52
+"DINAGAT ISLANDS","Fourth Decile",166.07,126.21
+"DINAGAT ISLANDS","Fifth Decile",174.07,119.69
+"DINAGAT ISLANDS","Sixth Decile",224.59,145.00
+"DINAGAT ISLANDS","Seventh Decile",243.13,150.91
+"DINAGAT ISLANDS","Eighth Decile",266.52,176.68
+"DINAGAT ISLANDS","Ninth Decile",315.80,176.36
+"DINAGAT ISLANDS","Tenth Decile",584.46,356.10
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","All Income Groups",179.00,150.69
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","First Decile",138.05,133.89
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Second Decile",148.52,137.96
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Third Decile",165.05,151.27
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Fourth Decile",173.34,151.72
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Fifth Decile",185.00,156.35
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Sixth Decile",180.80,156.49
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Seventh Decile",193.60,153.95
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Eighth Decile",184.90,153.47
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Ninth Decile",208.50,156.73
+"BANGSAMORO AUTONOMOUS REGION IN MUSLIM MINDANAO3/","Tenth Decile",288.52,184.50
+"BASILAN","All Income Groups",172.32,140.31
+"BASILAN","First Decile",161.96,141.86
+"BASILAN","Second Decile",157.46,133.53
+"BASILAN","Third Decile",166.57,138.48
+"BASILAN","Fourth Decile",177.79,143.26
+"BASILAN","Fifth Decile",174.30,138.08
+"BASILAN","Sixth Decile",175.95,139.58
+"BASILAN","Seventh Decile",173.25,134.31
+"BASILAN","Eighth Decile",167.33,134.96
+"BASILAN","Ninth Decile",184.48,148.25
+"BASILAN","Tenth Decile",267.63,178.11
+"LANAO DEL SUR","All Income Groups",222.77,194.78
+"LANAO DEL SUR","First Decile",215.72,200.00
+"LANAO DEL SUR","Second Decile",217.91,203.87
+"LANAO DEL SUR","Third Decile",224.12,198.60
+"LANAO DEL SUR","Fourth Decile",214.53,197.37
+"LANAO DEL SUR","Fifth Decile",226.90,192.47
+"LANAO DEL SUR","Sixth Decile",217.54,187.81
+"LANAO DEL SUR","Seventh Decile",211.29,173.15
+"LANAO DEL SUR","Eighth Decile",196.02,171.66
+"LANAO DEL SUR","Ninth Decile",220.49,184.59
+"LANAO DEL SUR","Tenth Decile",386.56,309.17
+"MAGUINDANAO","All Income Groups",141.05,141.88
+"MAGUINDANAO","First Decile",124.87,133.30
+"MAGUINDANAO","Second Decile",134.76,138.27
+"MAGUINDANAO","Third Decile",132.74,136.72
+"MAGUINDANAO","Fourth Decile",136.30,137.23
+"MAGUINDANAO","Fifth Decile",138.49,141.16
+"MAGUINDANAO","Sixth Decile",141.85,143.01
+"MAGUINDANAO","Seventh Decile",144.90,143.13
+"MAGUINDANAO","Eighth Decile",143.71,145.40
+"MAGUINDANAO","Ninth Decile",154.57,147.48
+"MAGUINDANAO","Tenth Decile",185.40,170.84
+"Maguindanao del Sur1/","All Income Groups",138.55,139.69
+"Maguindanao del Sur1/","First Decile",122.00,130.56
+"Maguindanao del Sur1/","Second Decile",133.60,138.22
+"Maguindanao del Sur1/","Third Decile",131.73,137.62
+"Maguindanao del Sur1/","Fourth Decile",138.67,138.10
+"Maguindanao del Sur1/","Fifth Decile",138.10,142.03
+"Maguindanao del Sur1/","Sixth Decile",139.00,140.34
+"Maguindanao del Sur1/","Seventh Decile",148.17,134.95
+"Maguindanao del Sur1/","Eighth Decile",137.62,139.59
+"Maguindanao del Sur1/","Ninth Decile",150.60,143.46
+"Maguindanao del Sur1/","Tenth Decile",174.29,162.57
+"Maguindanao del Norte1/","All Income Groups",144.60,144.10
+"Maguindanao del Norte1/","First Decile",132.00,134.21
+"Maguindanao del Norte1/","Second Decile",137.85,138.72
+"Maguindanao del Norte1/","Third Decile",133.85,136.11
+"Maguindanao del Norte1/","Fourth Decile",126.60,137.03
+"Maguindanao del Norte1/","Fifth Decile",139.16,138.91
+"Maguindanao del Norte1/","Sixth Decile",147.76,145.71
+"Maguindanao del Norte1/","Seventh Decile",144.90,148.26
+"Maguindanao del Norte1/","Eighth Decile",146.32,147.90
+"Maguindanao del Norte1/","Ninth Decile",163.76,150.99
+"Maguindanao del Norte1/","Tenth Decile",211.50,190.82
+"SULU","All Income Groups",199.34,147.34
+"SULU","First Decile",173.67,137.73
+"SULU","Second Decile",190.58,147.34
+"SULU","Third Decile",188.20,147.54
+"SULU","Fourth Decile",195.35,144.58
+"SULU","Fifth Decile",189.20,145.25
+"SULU","Sixth Decile",199.03,134.08
+"SULU","Seventh Decile",217.20,147.68
+"SULU","Eighth Decile",210.80,150.19
+"SULU","Ninth Decile",240.22,150.10
+"SULU","Tenth Decile",276.59,183.73
+"TAWI-TAWI","All Income Groups",167.76,118.78
+"TAWI-TAWI","First Decile",126.30,99.32
+"TAWI-TAWI","Second Decile",132.00,101.94
+"TAWI-TAWI","Third Decile",146.70,114.31
+"TAWI-TAWI","Fourth Decile",159.70,115.10
+"TAWI-TAWI","Fifth Decile",172.00,123.46
+"TAWI-TAWI","Sixth Decile",169.60,122.39
+"TAWI-TAWI","Seventh Decile",180.90,119.73
+"TAWI-TAWI","Eighth Decile",194.75,121.62
+"TAWI-TAWI","Ninth Decile",227.70,123.16
+"TAWI-TAWI","Tenth Decile",315.00,133.63
+"City of Cotabato","All Income Groups",187.38,188.46
+"City of Cotabato","First Decile",156.94,166.02
+"City of Cotabato","Second Decile",172.34,181.01
+"City of Cotabato","Third Decile",172.00,178.69
+"City of Cotabato","Fourth Decile",168.03,178.50
+"City of Cotabato","Fifth Decile",177.90,182.25
+"City of Cotabato","Sixth Decile",192.60,188.46
+"City of Cotabato","Seventh Decile",182.20,192.17
+"City of Cotabato","Eighth Decile",213.00,211.58
+"City of Cotabato","Ninth Decile",242.00,224.90
+"City of Cotabato","Tenth Decile",404.00,319.07
